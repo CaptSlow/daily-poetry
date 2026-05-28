@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Compiled Java bytecode
+*.class
+
+# Package artifacts
+*.jar
+*.war
+*.ear
+
+# Maven wrapper binary (properties file is kept — binary is not)
+.mvn/wrapper/maven-wrapper.jar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Log files
+*.log
+spring.log

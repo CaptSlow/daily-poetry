@@ -1,0 +1,13 @@
+### Get today's poem (with audio URL if available)
+GET {{host}}/api/v1/poem/today
+Accept: application/json
+
+### Expected response shape:
+# {
+#   "title": "Sonnet 18",
+#   "author": "William Shakespeare",
+#   "lines": ["Shall I compare thee to a summer's day?", ...],
+#   "lineCount": 14,
+#   "audioUrl": "http://localhost:8080/api/v1/audio/shakespeare-sonnet-18.mp3" | null,
+#   "date": "2026-05-25"
+# }

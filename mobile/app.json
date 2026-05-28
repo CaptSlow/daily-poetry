@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Daily Poetry",
+    "slug": "daily-poetry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.dailypoetry.app"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "dailypoetry"
+  }
+}

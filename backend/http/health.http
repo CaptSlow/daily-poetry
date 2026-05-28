@@ -1,0 +1,3 @@
+### Health check (Spring Actuator)
+GET {{management_host}}/actuator/health
+Accept: application/json
